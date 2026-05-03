@@ -1,0 +1,216 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.story-script-regular {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} /*Pour les polices*/
+
+body {
+  background-image: url(img/bg_cocktail.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position-y: -100px;
+} /*Place l'image de fond*/
+
+header {
+  position: relative;
+  background-color: #e46a6aea;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Story Script", sans-serif;
+}
+
+.logo {
+  font-size: 60px;
+  color: #111111;
+  text-decoration: none;
+}
+
+
+.footer {
+  background-color: #e46a6aea;
+;
+  padding: 15px 10px;
+  text-align: center;
+  margin-top: 60px;
+  color: #e7cdcd;
+  font-family: "Lora", serif;
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+}
+
+.menu-cache{
+  background-color: #d45c5c;
+  border-radius: 25px;
+  height: 400px;
+  width: 300px;
+  position: fixed;
+  left: -300px;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: bottom;
+  text-align: center;
+  font-size: 40px;
+  transition: 0.3s ease;
+  
+}/*animation et design de la partie qui sort et rentre dans l'écran*/
+
+.menu-cache.visible{
+  left: 0;
+}/*animation ou le menu rentre dans l'ecran*/
+
+.menu {
+  position: absolute;
+  left: 20px;
+  top: 40%;
+  transform: translateY(-50%);
+}/*positionement des barres du menu burger*/
+
+.menu-burger{
+  height: 50px;
+  width: 50px;
+  margin-right: auto;
+  position: relative;
+}
+
+.menu-cache a{
+  text-decoration: none;
+  color: #111111;
+}
+.menu-cache a:hover {
+  color: #494848;
+}
+/*quand la souris passe sur le texte il change de couleur*/
+
+.menu-burger span{
+  height: 5px;
+  width: 50px;
+  background-color: #111111;
+  border-radius: 25px;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate( 50%, 50%);
+  transition: 0.3s ease;
+} /*Design de base des barres*/
+
+.menu-burger span:nth-child(1) {
+  top: 25%;
+}
+
+.menu-burger span:nth-child(3) {
+  top: 75%;
+}
+
+.menu-burger.visible span:nth-child(1) {
+  top: 50%;
+  transform: translate( 50%, 50%) rotate(45deg);
+}
+
+.menu-burger.visible span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-burger.visible span:nth-child(3) {
+  top: 50%;
+  transform: translate( 50%, 50%) rotate(-45deg);
+}
+
+/*Design les barres et fait en sorte que les 3 barres deviennent une croix une fois passer dessus*/
+/* FORMULAIRE */
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5%;
+}
+
+.form {
+  background-color: #d45c5c5b;
+  border: 1px solid #d45c5ce0;
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-family: "Lora", sans-serif;
+  color: #e7cdcd;
+}
+
+.form h1 {
+  margin-bottom: 20px;
+}
+
+.form input {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.form button {
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 18px;
+
+  background-color: #d45c5ca2;
+  border: 2px solid #d45c5c;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background-color: #d45c5c;
+  color: #e7cdcd;
+}
+
+.form small {
+  color: red;
+  font-size: 12px;
+  height: 15px;
+}
+
+.form p{
+  margin-top: 20px;
+}
+
+/* entoure les sections selon si c'est bon ou non */
+.success {
+  border: 2px solid green;
+}
+
+.error {
+  border: 2px solid red;
+}
+
+/* Gère l'animation de la notif quand l'inscription est réussi*/
+.notif {
+  position: fixed;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #d45c5c;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.5s;
+  opacity: 0;
+}
+
+.notif.active {
+  bottom: 100px;
+  opacity: 1;
+}

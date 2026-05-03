@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <title>Découverte</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Story+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Story+Script&family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="img/favicon.svg" />
+    <!--Designs liés aux librairies ajoutées-->
+    <style>
+    html,
+    body {
+      position:relative;
+      height: 100%;
+    }
+    /*Replace les menus et header au dessus des slides*/
+  header {
+    position: relative;
+    z-index: 10;
+  }
+
+  .logo {
+    text-decoration: none;
+    color: #111111;
+  }
+
+  .menu {
+    position: absolute;
+    z-index: 30;
+  }
+
+  .menu-cache {
+    border-radius: 25px;
+    height: 350px;
+    z-index: 30;
+  }
+
+  .menu-cache.visible{
+    left: -25px;
+  }
+
+  .menu-burger{
+  z-index: 30;
+  }
+  /*Replace les menus et header au dessus des slides*/
+
+  /*Animation d'un texte*/
+  .texte1 {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 25px;
+    font-family: "Lora", sans-serif;
+    font-weight: bold;
+    color: #e7cdcd;
+    animation: pulse 4s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+      0% {
+          transform: scale(1);
+      }
+      50% {
+          transform: scale(1.15);
+      }
+      100% {
+          transform: scale(1);
+      }
+  }
+  /*Animation d'un texte*/
+
+    .swiper {
+      margin-top: 40px;
+      width: 700px;
+      height: 700px;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #bb696900;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+  .swiper-slide img {
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .swiper-slide:hover img {
+    transform: scale(1.1);
+  }
+  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <!--Designs liés aux librairies ajoutées-->
+</head>
+<body>
+   <header><a class="logo" href="index.html">Collecktail</a> <!--logo central-->
+      <div class="menu-cache">  <!--Menu caché qui se retracte tant que l'on clique pas sur les barres-->
+      <ul>
+        <li><a href="collection.html">Collection</a></li> 
+        <li><a href="cocktail.php">API</a></li>
+        <li><a href="decou.html">Découverte</a></li>
+        <li><a href="connect.html">Connexion</a></li>
+      </ul>
+    </div>
+
+      <nav class="menu"> <!--Ajout des barres du menu burger-->
+        <div class="menu-burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header> 
+    <!--Navbar-->
+
+    <div class="texte1"><p>Découvre ton prochain cocktail !</p></div>
+
+
+    <!--Swipper des images avec les ajouts GLightmode-->
+<div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+      <a href="img/mojito.jpg" 
+   class="glightbox" 
+   data-gallery="cocktails"
+   data-title="Mojito"
+   data-description="Un cocktail frais à base de menthe et citron vert">
+    <img src="img/mojito.jpg" alt="Mojito">
+  </a></div>
+      <div class="swiper-slide"><a href="img/daiquiri.jpg"
+     class="glightbox"
+     data-gallery="cocktails"
+     data-title="Daiquiri"
+     data-description="Cocktail simple et équilibré à base de rhum, citron vert et sucre."><img src="img/daiquiri.jpg"></a></div>
+      <div class="swiper-slide"><a href="img/dry_martini.jpg" 
+     class="glightbox" 
+     data-gallery="cocktails"
+     data-title="Dry Martini"
+     data-description="Cocktail dry à base de vermounth blanc sec.">
+    <img src="img/dry_martini.jpg" alt="Dry Martini">
+  </a></div>
+      <div class="swiper-slide"><a href="img/Negroni.jpg" 
+     class="glightbox" 
+     data-gallery="cocktails"
+     data-title="Negroni"
+     data-description="Un cocktail classique à base de gin et vermounth doux.">
+    <img src="img/Negroni.jpg" alt="Negroni">
+  </a></div>
+      <div class="swiper-slide"><a href="img/old_fashioned.jpg" 
+     class="glightbox" 
+     data-gallery="cocktails"
+     data-title="Old Fashioned"
+     data-description="Un cocktail à base de whisky bourbon, de sucre, d'eau gazeuse et d'angostura bitters.">
+    <img src="img/old_fashioned.jpg" alt="Old Fashioned">
+  </a></div>
+      <div class="swiper-slide"><a href="img/whisky_sour.jpg" 
+     class="glightbox" 
+     data-gallery="cocktails"
+     data-title="Whisky Sour"
+     data-description="Un cocktail qui mélange la saveur intense du bourbon (ou scotch), la fraîcheur du citron et la douceur du sucre de canne.">
+    <img src="img/whisky_sour.jpg" alt="Whisky Sour">
+  </a></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <!--Swipper des images avec les ajouts GLightmode-->
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+        dynamicBullets: true,
+      },
+    });
+  </script>
+  <!-- GLightmode -->
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script>
+  const lightbox = GLightbox({
+    selector: ".glightbox"
+  })
+</script>
+    <div class="btn">
+      <!--Boutton page suivante-->
+      <a type="button" class="button" href="collection.html">
+        Découvrir la collection</a
+      >
+    </div>
+    <footer class="footer">
+      <p>©2025 Collecktail — L'art du cocktail, Titouan Garnier</p>
+    </footer>
+    <script src="decou.js"></script>
+</body>
+</html>

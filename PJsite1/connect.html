@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inscription</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="connect.css" />
+  <link rel="icon" href="img/favicon.svg" />
+</head>
+
+<body>
+<header>
+  <a class="logo" href="index.html">Collecktail</a>
+  <div class="menu-cache">
+    <ul>
+      <li><a href="collection.html">Collection</a></li> 
+      <li><a href="cocktail.php">API</a></li>
+      <li><a href="decou.html">Découverte</a></li>
+      <li><a href="connect.html">Connexion</a></li>
+    </ul>
+  </div>
+  <nav class="menu">
+    <div class="menu-burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<main class="form-container">
+  <form id="formulaire" class="form">
+    <h1>Créer un compte 🍸</h1>
+    <input type="text" id="pseudo" placeholder="Pseudo">
+    <small></small>
+    <input type="email" id="email" placeholder="Email">
+    <small></small>
+    <input type="password" id="mdp" placeholder="Mot de passe">
+    <small></small>
+    <input type="password" id="confirmMdp" placeholder="Confirmer mot de passe">
+    <small></small>
+    <div class="choix">
+      <label>
+        <input type="checkbox" id="conditions">
+        J'accepte les conditions
+      </label>
+    </div>
+    <button type="submit">S'inscrire</button>
+    <p id="message"></p>
+  </form>
+  <div id="notif" class="notif">Inscription réussie !</div>
+</main>
+<footer class="footer">
+  <p>©2025 Collecktail — L'art du cocktail</p>
+</footer>
+<script src="connect.js"></script>
+
+</body>
+</html>
